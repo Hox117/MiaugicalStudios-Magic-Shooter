@@ -23,15 +23,6 @@ The project combines spell-based combat, exploration, object interaction, and le
 - **Player Profiles:** Create and manage player profiles and settings.
 - **Localization:** Support for multiple languages through Unity Localization.
 
-## Screenshots & Gameplay
-
-### Main Menu
-
-
-
-### Gameplay
-
-
 
 ## My Contributions
 
