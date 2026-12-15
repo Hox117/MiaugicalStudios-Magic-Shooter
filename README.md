@@ -73,12 +73,10 @@ Some of the implemented services include:
 
 ## Team
 
-Developed collaboratively by a five-person team as an academic project.
+Developed collaboratively as an academic project by a five-person team:
 
-## Repository
-
-[View the source code on GitHub](https://github.com/Hox117/MiaugicalStudios-Magic-Shooter)
-
-## Author
-
-**Hox117** — [GitHub Profile](https://github.com/Hox117)
+- **Hox117** — [GitHub Profile](https://github.com/Hox117)
+- **Arfeos** — [GitHub Profile](https://github.com/Arfeos)
+- **SergiMaMo** — [GitHub Profile](https://github.com/SergiMaMo)
+- **Dark2g** — [GitHub Profile](https://github.com/Dark2g)
+- **JlikeJaime** — [GitHub Profile](https://github.com/JlikeJaime)
